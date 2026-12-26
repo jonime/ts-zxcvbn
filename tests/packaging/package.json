@@ -10,6 +10,6 @@
     "test:cjs": "node test-cjs.cjs",
     "test:esm": "node test-esm.mjs",
     "test:tree-shake": "node check-tree-shake.mjs",
-    "test": "npm run test:cjs && npm run test:esm && npm run test:tree-shake"
+    "test": "tsc --ignoreConfig --strict --noEmit --module nodenext test-types.mts && tsc --ignoreConfig --strict --noEmit --module node16 test-types.mts && npm run test:cjs && npm run test:esm && npm run test:tree-shake"
   }
 }

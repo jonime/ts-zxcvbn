@@ -18,6 +18,6 @@ export default defineConfig({
   target: 'es2015',
   outExtensions: ({ format }) => ({
     js: format === 'cjs' ? '.js' : '.mjs',
-    dts: '.d.ts',
+    dts: format === 'cjs' ? '.d.ts' : '.d.mts',
   }),
 });
