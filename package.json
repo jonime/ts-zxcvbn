@@ -10,29 +10,54 @@
   "types": "dist/main.d.ts",
   "exports": {
     ".": {
-      "types": "./dist/main.d.ts",
-      "import": "./dist/main.mjs",
-      "require": "./dist/main.js"
+      "import": {
+        "types": "./dist/main.d.mts",
+        "default": "./dist/main.mjs"
+      },
+      "require": {
+        "types": "./dist/main.d.ts",
+        "default": "./dist/main.js"
+      }
     },
     "./names/finnish": {
-      "types": "./dist/names/finnish.d.ts",
-      "import": "./dist/names/finnish.mjs",
-      "require": "./dist/names/finnish.js"
+      "import": {
+        "types": "./dist/names/finnish.d.mts",
+        "default": "./dist/names/finnish.mjs"
+      },
+      "require": {
+        "types": "./dist/names/finnish.d.ts",
+        "default": "./dist/names/finnish.js"
+      }
     },
     "./names/english": {
-      "types": "./dist/names/english.d.ts",
-      "import": "./dist/names/english.mjs",
-      "require": "./dist/names/english.js"
+      "import": {
+        "types": "./dist/names/english.d.mts",
+        "default": "./dist/names/english.mjs"
+      },
+      "require": {
+        "types": "./dist/names/english.d.ts",
+        "default": "./dist/names/english.js"
+      }
     },
     "./frequencies/passwords": {
-      "types": "./dist/frequencies/passwords.d.ts",
-      "import": "./dist/frequencies/passwords.mjs",
-      "require": "./dist/frequencies/passwords.js"
+      "import": {
+        "types": "./dist/frequencies/passwords.d.mts",
+        "default": "./dist/frequencies/passwords.mjs"
+      },
+      "require": {
+        "types": "./dist/frequencies/passwords.d.ts",
+        "default": "./dist/frequencies/passwords.js"
+      }
     },
     "./frequencies/passwords-lite": {
-      "types": "./dist/frequencies/passwords-lite.d.ts",
-      "import": "./dist/frequencies/passwords-lite.mjs",
-      "require": "./dist/frequencies/passwords-lite.js"
+      "import": {
+        "types": "./dist/frequencies/passwords-lite.d.mts",
+        "default": "./dist/frequencies/passwords-lite.mjs"
+      },
+      "require": {
+        "types": "./dist/frequencies/passwords-lite.d.ts",
+        "default": "./dist/frequencies/passwords-lite.js"
+      }
     }
   },
   "repository": "jonime/ts-zxcvbn",
