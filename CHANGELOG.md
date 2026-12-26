@@ -1,3 +1,10 @@
+## [7.0.3](https://github.com/jonime/ts-zxcvbn/compare/v7.0.2...v7.0.3) (2026-12-26)
+
+
+### Bug Fixes
+
+* resolve ESM default imports under NodeNext and Node16 ([aa48f50](https://github.com/jonime/ts-zxcvbn/commit/aa48f509b977419df5754944db5af709a4adda58))
+
 ## [7.0.2](https://github.com/jonime/ts-zxcvbn/compare/v7.0.1...v7.0.2) (2026-09-06)
 
 

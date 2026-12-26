@@ -1,6 +1,6 @@
 {
   "name": "ts-zxcvbn",
-  "version": "7.0.2",
+  "version": "7.0.3",
   "description": "realistic password strength estimation",
   "author": "Joni Mertoniemi",
   "license": "MIT",
