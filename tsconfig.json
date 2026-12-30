@@ -1,8 +1,7 @@
 {
   "compilerOptions": {
-    "ignoreDeprecations": "6.0",
     "skipLibCheck": true,
-    "target": "es5",
+    "target": "ES2015",
     "lib": ["ES2019", "dom"],
     "rootDir": "src",
     "outDir": "lib",
